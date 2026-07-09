@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+generated_docs/*.docx
+downloaded/
+.venv/
+venv/
+*.egg-info/
